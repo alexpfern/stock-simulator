@@ -1,0 +1,6 @@
+- All previous code remains exactly the same.
+- In the controller package, we created a new interface Features which contains methods for each of the features of our GUI, as well as a method for connecting the controller and view. This allows us to utilize the features design for working with the GUI.
+- In the controller package, we created a new class GUIController which implements the Features interface and contains a reference to a DatedStockModel object and a GUIStockView object, thus facilitating communication between the model and GUI.
+- In the view package, we created an interface GUIStockView that contains methods for updating the view in accordance with any actions performed, as well as a method for adding features from a Features object as action listeners in the GUI.
+- In the view package, we created a class GUIStockViewImpl which implements the GUIStockView interface and contains panels, buttons, and inputs for each of the features of our stock simulator, allowing for all actions to be performed within one screen.
+- Our main method now reads the args passed into it to determine whether to run the GUI or text interface version of our program, and exits the program if the arguments do not match up with either.
